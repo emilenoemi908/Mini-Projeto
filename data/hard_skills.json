@@ -1,0 +1,190 @@
+{
+  "python": {
+    "sinonimos": ["Python", "python", "py"],
+    "peso": 10
+  },
+  "javascript": {
+    "sinonimos": ["JavaScript", "Javascript", "javascript", "JS", "js", "EcmaScript", "ecmascript"],
+    "peso": 10
+  },
+  "typescript": {
+    "sinonimos": ["TypeScript", "Typescript", "typescript", "TS", "ts"],
+    "peso": 8
+  },
+  "node-js": {
+    "sinonimos": ["Node", "node", "Node.js", "NodeJS", "node.js", "nodejs", "Express.js", "express.js", "Express", "express"],
+    "peso": 10
+  },
+  "react": {
+    "sinonimos": ["React", "react", "React.js", "react.js", "ReactJS", "reactjs"],
+    "peso": 10
+  },
+  "vue-js": {
+    "sinonimos": ["Vue", "vue", "Vue.js", "vue.js", "VueJS", "vuejs"],
+    "peso": 8
+  },
+  "angular": {
+    "sinonimos": ["Angular", "angular"],
+    "peso": 8
+  },
+  "mongodb": {
+    "sinonimos": ["MongoDB", "mongodb", "Mongo", "mongo", "NoSQL", "nosql"],
+    "peso": 8
+  },
+  "postgresql": {
+    "sinonimos": ["PostgreSQL", "postgresql", "Postgres", "postgres", "PG", "pg"],
+    "peso": 8
+  },
+  "mysql": {
+    "sinonimos": ["MySQL", "mysql", "SQL", "sql"],
+    "peso": 7
+  },
+  "docker": {
+    "sinonimos": ["Docker", "docker", "Container", "container", "Containers", "containers", "Dockerfile", "dockerfile"],
+    "peso": 7
+  },
+  "kubernetes": {
+    "sinonimos": ["Kubernetes", "kubernetes", "K8s", "k8s"],
+    "peso": 8
+  },
+  "aws": {
+    "sinonimos": ["AWS", "aws", "Amazon Web Services", "amazon web services", "Amazon AWS", "amazon aws", "Lambda", "lambda", "EC2", "ec2", "S3", "s3"],
+    "peso": 8
+  },
+  "azure": {
+    "sinonimos": ["Azure", "azure", "Microsoft Azure", "microsoft azure"],
+    "peso": 7
+  },
+  "git": {
+    "sinonimos": ["Git", "git", "GitHub", "github", "GitLab", "gitlab"],
+    "peso": 6
+  },
+  "apis-rest": {
+    "sinonimos": ["API REST", "api rest", "REST API", "rest api", "APIs REST", "apis rest", "RESTful", "restful", "RESTful API", "restful api"],
+    "peso": 8
+  },
+  "graphql": {
+    "sinonimos": ["GraphQL", "graphql", "GQL", "gql"],
+    "peso": 7
+  },
+  "pandas": {
+    "sinonimos": ["Pandas", "pandas"],
+    "peso": 8
+  },
+  "numpy": {
+    "sinonimos": ["NumPy", "Numpy", "numpy", "NP", "np"],
+    "peso": 6
+  },
+  "scikit-learn": {
+    "sinonimos": ["Scikit-learn", "Scikit-Learn", "scikit-learn", "Sklearn", "sklearn", "scikit learn", "Machine Learning", "machine learning", "ML", "ml"],
+    "peso": 8
+  },
+  "tensorflow": {
+    "sinonimos": ["TensorFlow", "Tensorflow", "tensorflow", "TF", "tf"],
+    "peso": 8
+  },
+  "power-bi": {
+    "sinonimos": ["Power BI", "Power Bi", "power bi", "PowerBI", "powerbi", "Dashboard", "dashboard"],
+    "peso": 7
+  },
+  "tableau": {
+    "sinonimos": ["Tableau", "tableau"],
+    "peso": 6
+  },
+  "excel": {
+    "sinonimos": ["Excel", "excel", "Planilhas", "planilhas"],
+    "peso": 6
+  },
+  "jest": {
+    "sinonimos": ["Jest", "jest"],
+    "peso": 6
+  },
+  "cypress": {
+    "sinonimos": ["Cypress", "cypress"],
+    "peso": 6
+  },
+  "django": {
+    "sinonimos": ["Django", "django"],
+    "peso": 10
+  },
+  "html5": {
+    "sinonimos": ["HTML5", "Html5", "html5", "HTML", "html"],
+    "peso": 6
+  },
+  "css3": {
+    "sinonimos": ["CSS3", "Css3", "css3", "CSS", "css"],
+    "peso": 6
+  },
+  "redux": {
+    "sinonimos": ["Redux", "redux"],
+    "peso": 7
+  },
+  "nestjs": {
+    "sinonimos": ["NestJS", "Nestjs", "nestjs"],
+    "peso": 8
+  },
+  "redis": {
+    "sinonimos": ["Redis", "redis"],
+    "peso": 6
+  },
+  "rabbitmq": {
+    "sinonimos": ["RabbitMQ", "Rabbitmq", "rabbitmq"],
+    "peso": 6
+  },
+  "kafka": {
+    "sinonimos": ["Kafka", "kafka", "Apache Kafka", "apache kafka"],
+    "peso": 6
+  },
+  "jenkins": {
+    "sinonimos": ["Jenkins", "jenkins"],
+    "peso": 6
+  },
+  "terraform": {
+    "sinonimos": ["Terraform", "terraform"],
+    "peso": 7
+  },
+  "firebase": {
+    "sinonimos": ["Firebase", "firebase"],
+    "peso": 6
+  },
+  "next-js": {
+    "sinonimos": ["Next.js", "NextJS", "next.js", "nextjs"],
+    "peso": 8
+  },
+  "flutter": {
+    "sinonimos": ["Flutter", "flutter"],
+    "peso": 7
+  },
+  "swift": {
+    "sinonimos": ["Swift", "swift"],
+    "peso": 8
+  },
+  "kotlin": {
+    "sinonimos": ["Kotlin", "kotlin"],
+    "peso": 8
+  },
+  "java": {
+    "sinonimos": ["Java", "java"],
+    "peso": 9
+  },
+  "c-sharp": {
+    "sinonimos": ["C#", "C Sharp", "c#", "c sharp"],
+    "peso": 8
+  },
+  "php": {
+    "sinonimos": ["PHP", "php"],
+    "peso": 7
+  },
+  "ruby": {
+    "sinonimos": ["Ruby", "ruby", "Ruby on Rails", "ruby on rails"],
+    "peso": 7
+  },
+  "go": {
+    "sinonimos": ["Go", "go", "Golang", "golang"],
+    "peso": 8
+  },
+  "rust": {
+    "sinonimos": ["Rust", "rust"],
+    "peso": 7
+  }
+}

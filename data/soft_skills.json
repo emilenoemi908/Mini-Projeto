@@ -1,0 +1,50 @@
+{
+  "comunicacao": {
+    "peso": 8,
+    "keywords": ["comunicação", "comunicar", "apresentar", "explicar", "escrever", "dialogar", "expressar"],
+    "evidencias_avancado": ["liderou apresentações", "ministrou treinamentos", "palestrante", "articulou"],
+    "evidencias_intermediario": ["comunicou com", "apresentou para", "documentou", "escreveu relatórios"]
+  },
+  "trabalho_equipe": {
+    "peso": 8,
+    "keywords": ["trabalho em equipe", "colaboração", "colaborar", "equipe", "time", "squad", "grupo"],
+    "evidencias_avancado": ["liderou equipe", "coordenou time", "gerenciou squad", "liderança"],
+    "evidencias_intermediario": ["trabalhou com equipe", "colaborou com", "participou de projeto"]
+  },
+  "lideranca": {
+    "peso": 10,
+    "keywords": ["liderança", "liderar", "coordenar", "gerenciar", "mentorar", "supervisionar"],
+    "evidencias_avancado": ["liderou equipe", "gerenciou projeto", "coordenou área", "liderança técnica"],
+    "evidencias_intermediario": ["liderou projeto", "co-liderou", "assumiu liderança"]
+  },
+  "resolucao_problemas": {
+    "peso": 9,
+    "keywords": ["resolução", "solucionar", "problemas", "desafios", "solução", "otimização"],
+    "evidencias_avancado": ["resolveu problemas complexos", "otimizou processos", "solucionou críticos"],
+    "evidencias_intermediario": ["resolução de problemas", "solucionou issues", "resolveu bugs"]
+  },
+  "proatividade": {
+    "peso": 7,
+    "keywords": ["proativo", "proatividade", "iniciativa", "autonomia", "auto gerenciamento"],
+    "evidencias_avancado": ["iniciativa própria", "propos soluções", "antecipou problemas"],
+    "evidencias_intermediario": ["tomou iniciativa", "sugeriu melhorias", "proativo em"]
+  },
+  "adaptabilidade": {
+    "peso": 6,
+    "keywords": ["adaptabilidade", "adaptar", "flexibilidade", "flexível", "mudanças", "aprendizado rápido"],
+    "evidencias_avancado": ["adaptou-se rapidamente", "multifuncional", "versátil em tecnologias"],
+    "evidencias_intermediario": ["adaptação a mudanças", "aprendeu rapidamente", "flexível para"]
+  },
+  "criatividade": {
+    "peso": 6,
+    "keywords": ["criatividade", "criativo", "inovação", "inovador", "criar", "desenvolver"],
+    "evidencias_avancado": ["desenvolveu solução inovadora", "criou produto", "inovação em processos"],
+    "evidencias_intermediario": ["soluções criativas", "abordagem inovadora", "criativo em"]
+  },
+  "organizacao": {
+    "peso": 7,
+    "keywords": ["organização", "organizado", "planejamento", "metodologia", "estrutura"],
+    "evidencias_avancado": ["organizou processos", "estruturou equipe", "planejamento estratégico"],
+    "evidencias_intermediario": ["boa organização", "planejou atividades", "organizou projetos"]
+  }
+}
