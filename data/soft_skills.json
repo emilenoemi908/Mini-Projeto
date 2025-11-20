@@ -2,49 +2,49 @@
   "comunicacao": {
     "peso": 8,
     "keywords": ["comunicação", "comunicar", "apresentar", "explicar", "escrever", "dialogar", "expressar"],
-    "evidencias_avancado": ["liderou apresentações", "ministrou treinamentos", "palestrante", "articulou"],
-    "evidencias_intermediario": ["comunicou com", "apresentou para", "documentou", "escreveu relatórios"]
+    "evidencias_avancado": ["apresentações", "treinamentos", "documentação", "clara", "workshops", "mediou", "relatórios", "resultados", "cerimônias", "decisões", "liderou", "articulou"],
+    "evidencias_intermediario": ["progresso", "demos", "APIs", "guias", "reuniões", "colaborou", "explicou", "compartilhou", "comunicou"]
   },
   "trabalho_equipe": {
     "peso": 8,
-    "keywords": ["trabalho em equipe", "colaboração", "colaborar", "equipe", "time", "squad", "grupo"],
-    "evidencias_avancado": ["liderou equipe", "coordenou time", "gerenciou squad", "liderança"],
-    "evidencias_intermediario": ["trabalhou com equipe", "colaborou com", "participou de projeto"]
+    "keywords": ["liderança de equipe", "trabalho em equipe", "colaboração", "colaborar", "equipe", "time", "squad", "grupo"],
+    "evidencias_avancado": ["liderou", "coordenou", "facilitou", "cultura", "integrou", "mediou", "co-criou", "guilds", "projetos", "retrospectivas", "chapter", "iniciativas"],
+    "evidencias_intermediario": ["squad", "colaborou", "programação", "contribuiu", "auxiliou", "DevOps", "QA", "comunidades", "trabalhou"]
   },
   "lideranca": {
     "peso": 10,
     "keywords": ["liderança", "liderar", "coordenar", "gerenciar", "mentorar", "supervisionar"],
-    "evidencias_avancado": ["liderou equipe", "gerenciou projeto", "coordenou área", "liderança técnica"],
-    "evidencias_intermediario": ["liderou projeto", "co-liderou", "assumiu liderança"]
+    "evidencias_avancado": ["liderou", "técnica", "gerenciou", "coordenou", "comitê", "orçamento", "decisão", "crise", "transformação", "mentorou", "aquisição", "programa"],
+    "evidencias_intermediario": ["co-liderou", "estagiários", "supervisionou", "facilitou", "task", "iniciativa", "hires", "projeto"]
   },
   "resolucao_problemas": {
     "peso": 9,
     "keywords": ["resolução", "solucionar", "problemas", "desafios", "solução", "otimização"],
-    "evidencias_avancado": ["resolveu problemas complexos", "otimizou processos", "solucionou críticos"],
-    "evidencias_intermediario": ["resolução de problemas", "solucionou issues", "resolveu bugs"]
+    "evidencias_avancado": ["problema", "otimizou", "incidente", "diagnóstico", "arquitetou", "task", "criativa", "queries", "solucionou", "implementou", "sistema", "correção"],
+    "evidencias_intermediario": ["bugs", "problemas", "correções", "conflitos", "analisou", "issues", "resolveu", "corrigiu", "criativos"]
   },
   "proatividade": {
     "peso": 7,
     "keywords": ["proativo", "proatividade", "iniciativa", "autonomia", "auto gerenciamento"],
-    "evidencias_avancado": ["iniciativa própria", "propos soluções", "antecipou problemas"],
-    "evidencias_intermediario": ["tomou iniciativa", "sugeriu melhorias", "proativo em"]
+    "evidencias_avancado": ["antecipou", "propos", "problema", "arquitetura", "sistema", "própria", "oportunidade", "necessidade", "iniciativa", "ferramenta", "resolveu", "programa", "identificou"],
+    "evidencias_intermediario": ["sugeriu", "iniciativa", "aprender", "reportou", "gerenciamento", "ferramentas", "compartilhar", "melhorias"]
   },
   "adaptabilidade": {
     "peso": 6,
-    "keywords": ["adaptabilidade", "adaptar", "flexibilidade", "flexível", "mudanças", "aprendizado rápido"],
-    "evidencias_avancado": ["adaptou-se rapidamente", "multifuncional", "versátil em tecnologias"],
-    "evidencias_intermediario": ["adaptação a mudanças", "aprendeu rapidamente", "flexível para"]
+    "keywords": ["adaptabilidade", "adaptar", "flexibilidade", "flexível", "mudanças", "aprendizado rápido", "adaptabilidade entre tecnologias e projetos"],
+    "evidencias_avancado": ["flexível","rapidamente","adaptou", "mudanças", "multifuncional", "transição", "metodologias", "versátil", "resiliência", "culturas", "trabalhar", "migração", "fusões", "setores"],
+    "evidencias_intermediario": ["rápida", "framework", "flexível", "processos", "ferramentas", "aprendizado", "diferentes", "adaptação"]
   },
   "criatividade": {
     "peso": 6,
     "keywords": ["criatividade", "criativo", "inovação", "inovador", "criar", "desenvolver"],
-    "evidencias_avancado": ["desenvolveu solução inovadora", "criou produto", "inovação em processos"],
-    "evidencias_intermediario": ["soluções criativas", "abordagem inovadora", "criativo em"]
+    "evidencias_avancado": ["algoritmo", "produto", "inovação", "processo", "arquitetura", "feature", "framework", "UX", "solução", "POC", "modelo", "idealizador"],
+    "evidencias_intermediario": ["soluções", "criativas", "inovadora", "resolver", "prototipagem", "originais", "abordagem", "otimizações"]
   },
   "organizacao": {
     "peso": 7,
     "keywords": ["organização", "organizado", "planejamento", "metodologia", "estrutura"],
-    "evidencias_avancado": ["organizou processos", "estruturou equipe", "planejamento estratégico"],
-    "evidencias_intermediario": ["boa organização", "planejou atividades", "organizou projetos"]
+    "evidencias_avancado": ["pipeline", "design", "estratégico", "framework", "processos", "transição", "programa", "capacidade", "centro", "estruturou", "organizou", "planejamento"],
+    "evidencias_intermediario": ["repositórios", "roadmap", "organização", "documentação", "convenções", "ambiente", "capacitações", "biblioteca", "planejou"]
   }
 }
