@@ -126,49 +126,73 @@ with aba2:
                     st.session_state.candidatos_lista.pop(i)
                     st.rerun()
         
-        st.markdown("---")
+    st.markdown("---")
+
+    if st.button("Gerar Ranking", type="primary", use_container_width=True):
+        with st.spinner(f"Analisando {len(st.session_state.candidatos_lista)} candidatos..."):
+            candidatos_adaptados = []
+            for cand in st.session_state.candidatos_lista:
+                candidatos_adaptados.append({'nome': cand['nome'],'cv': cand['curriculo']})
+            
+            ranking = analista.analisar_multiplos_candidatos(candidatos_adaptados, vaga_ranking)
         
-        if st.button("Gerar Ranking", type="primary", use_container_width=True):
-            with st.spinner(f"Analisando {len(st.session_state.candidatos_lista)} candidatos..."):
-                candidatos_adaptados = []
-                for cand in st.session_state.candidatos_lista:
-                    candidatos_adaptados.append({'nome': cand['nome'],'cv': cand['curriculo']})
+        st.success(f"Ranking gerado com {len(ranking)} candidatos!")
+        
+        dados_tabela = []
+        for cand in ranking:
+            hard_skills_limpos = [skill.replace('-', ' ').title() for skill in cand['hard_skills'][:3]]
+            
+            soft_skills_amigaveis = []
+            if cand.get('soft_skills'):
+                nomes_amigaveis = {'comunicacao': 'Comunicação','trabalho_equipe': 'Trabalho em Equipe', 'lideranca': 'Liderança','resolucao_problemas': 'Resolução de Problemas'}
+                for skill in cand['soft_skills'][:2]:
+                    skill_nome = skill.split(' (')[0]  
+                    nome_amigavel = nomes_amigaveis.get(skill_nome, skill_nome)
+                    soft_skills_amigaveis.append(nome_amigavel)
+            
+            dados_tabela.append({
+                'Posição': cand['posicao'],
+                'Candidato': cand['nome'],
+                'Score': cand['score'],
+                'Hard Skills': ', '.join(hard_skills_limpos),
+                'Soft Skills': ', '.join(soft_skills_amigaveis) if soft_skills_amigaveis else 'Nenhuma',
+                'Recomendação': cand['recomendacao']
+            })
+        
+        df = pd.DataFrame(dados_tabela)
+        st.dataframe(df, width='stretch') 
+        
+        st.subheader("Top 3 Candidatos")
+        cols = st.columns(3)
+        for i, cand in enumerate(ranking[:3]):
+            with cols[i]:
                 
-                ranking = analista.analisar_multiplos_candidatos(candidatos_adaptados, vaga_ranking)
-            
-            st.success(f"Ranking gerado com {len(ranking)} candidatos!")
-            
-            dados_tabela = []
-            for cand in ranking:
+                st.markdown(f"**{cand['nome']} - {cand['score']} pts**")
+                
                 hard_skills_limpos = [skill.replace('-', ' ').title() for skill in cand['hard_skills'][:3]]
+                st.markdown(f"**Hard Skills:** {', '.join(hard_skills_limpos)}")
                 
                 soft_skills_amigaveis = []
                 if cand.get('soft_skills'):
-                    nomes_amigaveis = {'comunicacao': 'Comunicação','trabalho_equipe': 'Trabalho em Equipe', 'lideranca': 'Liderança','resolucao_problemas': 'Resolução de Problemas'}
-                    for skill in cand['soft_skills'][:2]:
+                    nomes_amigaveis = {
+                        'comunicacao': 'Comunicação',
+                        'trabalho_equipe': 'Trabalho em Equipe', 
+                        'lideranca': 'Liderança',
+                        'resolucao_problemas': 'Resolução de Problemas',
+                        'proatividade': 'Proatividade',
+                        'adaptabilidade': 'Adaptabilidade',
+                        'criatividade': 'Criatividade',
+                        'organizacao': 'Organização'
+                    }
+                    
+                    for skill in cand['soft_skills'][:3]:  
                         skill_nome = skill.split(' (')[0]  
-                        nome_amigavel = nomes_amigaveis.get(skill_nome, skill_nome)
+                        nome_amigavel = nomes_amigaveis.get(skill_nome, skill_nome.replace('_', ' ').title())
                         soft_skills_amigaveis.append(nome_amigavel)
                 
-                dados_tabela.append({'Posição': cand['posicao'],'Candidato': cand['nome'],'Score': cand['score'],'Hard Skills': ', '.join(hard_skills_limpos),'Soft Skills': ', '.join(soft_skills_amigaveis) if soft_skills_amigaveis else 'Nenhuma','Recomendação': cand['recomendacao']})
-            
-            df = pd.DataFrame(dados_tabela)
-            st.dataframe(df, use_container_width=True)
-            
-            st.subheader("Top 3 Candidatos")
-            cols = st.columns(3)
-            for i, cand in enumerate(ranking[:3]):
-                with cols[i]:
-                    st.metric(
-                        label=f"{i+1}º - {cand['nome']}",
-                        value=f"{cand['score']} pts"
-                    )
-                    hard_skills_limpos = [skill.replace('-', ' ').title() for skill in cand['hard_skills'][:2]]
-                    st.caption(f"Hard Skills: {', '.join(hard_skills_limpos)}")
-                    
-                    if cand.get('soft_skills'):
-                        soft_skills_amigaveis = []
-                        nomes_amigaveis = {'comunicacao': 'Comunicação','trabalho_equipe': 'Trabalho em Equipe', 'lideranca': 'Liderança','resolucao_problemas': 'Resolução de Problemas'}
-                        for skill in cand['soft_skills'][:2]:
-                            skill_nome = skill.split(' (')[0]
-  
+                if soft_skills_amigaveis:
+                     st.markdown(f"**Soft Skills:** {', '.join(soft_skills_amigaveis)}")
+                
+                
+                st.markdown("---")
+                
