@@ -12,7 +12,8 @@
     "peso": 8
   },
   "node-js": {
-    "sinonimos": ["Node", "node", "Node.js", "NodeJS", "node.js", "nodejs", "Express.js", "express.js", "Express", "express"],
+    "sinonimos": ["Node", "node", "Node.js", "NodeJS", "node.js", "nodejs", "react native",
+    "react/", "react +", "react com", "react e"],
     "peso": 10
   },
   "react": {
@@ -32,7 +33,7 @@
     "peso": 8
   },
   "postgresql": {
-    "sinonimos": ["PostgreSQL", "postgresql", "Postgres", "postgres", "PG", "pg"],
+    "sinonimos": ["Postgresql","PostgreSQL", "postgresql", "Postgres", "postgres", "PG", "pg"],
     "peso": 8
   },
   "mysql": {
@@ -186,5 +187,9 @@
   "rust": {
     "sinonimos": ["Rust", "rust"],
     "peso": 7
+  },
+  "express": {
+  "sinonimos": ["express","Express.js","Express.JS","Express.Js",   "express.js", "expressjs"],
+  "peso": 8
   }
 }
